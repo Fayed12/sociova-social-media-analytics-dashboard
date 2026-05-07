@@ -641,16 +641,8 @@ select,
 option,
 optgroup,
 li,
-p,
 img,
-span,
-svg,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+svg {
     user-select: none;
 }
 

@@ -6,6 +6,9 @@ import useTheme from "../../../hooks/useTheme";
 // react
 import { useEffect, useState } from "react";
 
+// react router
+import { useNavigate } from "react-router";
+
 // react icons
 import { FiMenu, FiX } from "react-icons/fi";
 import { MdDarkMode } from "react-icons/md";
@@ -13,6 +16,8 @@ import { CiLight } from "react-icons/ci";
 
 function NavBar() {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+    const navigate = useNavigate();
 
     const { themeValue, toggleTheme } = useTheme()
 
@@ -50,13 +55,13 @@ function NavBar() {
                         <a href="#contact" onClick={() => setIsMobileMenuOpen(false)}>Contact</a>
 
                         <div className={styles.mobileActions}>
-                            <MainButton content="Get Started" action="primary" />
+                            <MainButton content="Get Started" action="primary" clickEvent={() => navigate("/login")} />
                         </div>
                     </div>
 
                     <div className={styles.desktopActions}>
                         <MainButton content={themeValue === "dark" ? <MdDarkMode size={24} /> : <CiLight size={24} />} action="ghost" clickEvent={() => toggleTheme()} />
-                        <MainButton content="Get Started" action="primary" />
+                        <MainButton content="Get Started" action="primary" clickEvent={() => navigate("/login")} />
                     </div>
 
 

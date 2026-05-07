@@ -1,5 +1,6 @@
 // local
 import router from "./router/mainRouter"
+import UserProvider from "./context/auth/userContext"
 import ThemeProvider from "./context/themeContext"
 
 // react
@@ -24,8 +25,10 @@ createRoot(document.getElementById('root')).render(
       newestOnTop={false}
       closeOnClick
       pauseOnHover />
-    <ThemeProvider>
-      <RouterProvider router={router} />
-    </ThemeProvider>
+    <UserProvider>
+      <ThemeProvider>
+        <RouterProvider router={router} />
+      </ThemeProvider>
+    </UserProvider>
   </StrictMode>,
 )

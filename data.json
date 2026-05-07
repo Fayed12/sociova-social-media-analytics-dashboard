@@ -2,17 +2,15 @@
     "users": [
         {
             "id": 1,
-            "name": "John Doe",
-            "email": "[EMAIL_ADDRESS]",
-            "password": "password",
-            "role": "admin"
+            "name": "mohamed fayed",
+            "email": "mohamed@gmail.com",
+            "password": "1234546"
         },
         {
             "id": 2,
-            "name": "Jane Doe",
-            "email": "[EMAIL_ADDRESS]",
-            "password": "password",
-            "role": "user"
+            "name": "noha hosny",
+            "email": "noha@gmail.com",
+            "password": "1234546"
         }
     ],
     "posts": [

@@ -6,7 +6,7 @@ import ContactUs from "../../components/landing/contact-us/contactUs";
 import MainButton from "../../components/ui/button/MainButton";
 
 // react router
-// import { useNavigate } from "react-router";
+import { useNavigate } from "react-router";
 
 // react
 import { useState, useEffect } from "react";
@@ -89,7 +89,7 @@ const faqData = [
 ];
 
 function LandingPage() {
-    // const navigate = useNavigate();
+    const navigate = useNavigate();
 
     const [openFaqIndex, setOpenFaqIndex] = useState(null)
 
@@ -136,7 +136,7 @@ function LandingPage() {
                             Sociova provides enterprise-grade analytics, AI-driven insights, and deep audience segmentation tools to take your digital presence to the next level.
                         </p>
                         <div className={styles.heroActions}>
-                            <MainButton content="Get Started" action="primary" />
+                            <MainButton content="Get Started" action="primary" clickEvent={() => navigate("/login")} />
                             <MainButton content="View Pricing" action="outline" clickEvent={() => {
                                 document.getElementById("pricing")?.scrollIntoView({
                                     behavior: "smooth",
@@ -222,7 +222,7 @@ function LandingPage() {
                                 With a relentless focus on actionable insights and user experience, we partner with our customers to turn social data into a competitive advantage and measurable results.
                             </p>
                             <div className={styles.aboutActions}>
-                                <MainButton content="Learn More" action="primary" />
+                                <MainButton content="Learn More" action="primary" clickEvent={() => navigate("/login")} />
                                 <MainButton content="Contact Us" action="outline" clickEvent={() => {
                                     document.getElementById("contact")?.scrollIntoView({ behavior: "smooth", block: "center" })
                                 }} />

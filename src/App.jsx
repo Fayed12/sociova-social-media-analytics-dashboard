@@ -1,11 +1,42 @@
+// local
+import useTheme from './hooks/useTheme';
+import OfflinePage from './pages/offline-page/offlinePage';
+
+// react
+import { useEffect, useState } from 'react';
+
+// router
+import { Outlet } from 'react-router';
+
+
 function App() {
+  const { themeValue } = useTheme()
+
+  const [isOnline, setIsOnline] = useState(navigator.onLine)
+
+  // handle theme changes
+  useEffect(() => {
+    if (themeValue === "light") {
+      document.body.classList.add("light");
+    } else {
+      document.body.classList.remove("light");
+    }
+  }, [themeValue])
+
+  // handle online and offline status
+  useEffect(() => {
+    window.addEventListener("online", () => setIsOnline(true))
+    window.addEventListener("offline", () => setIsOnline(false))
+
+    return () => {
+      window.removeEventListener("online", () => setIsOnline(true))
+      window.removeEventListener("offline", () => setIsOnline(false))
+    }
+  }, [])
 
   return (
     <>
-      <div>
-        <h2 className="type-h1">Sociova - Social Media Analytics Dashboard</h2>
-        <h2 className="type-h1">Sociova - Social Media Analytics Dashboard</h2>
-      </div>
+      {!isOnline ? <OfflinePage /> : <Outlet />}
     </>
   )
 }

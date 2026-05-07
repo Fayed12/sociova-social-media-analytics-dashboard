@@ -220,7 +220,8 @@
 /* spaces and sizes */
 :root {
     /* ── Font Families ───────────────────────── */
-    --font-sans: normalInter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-sans:
+        normalInter, ui-sans-serif, system-ui, -apple-system, sans-serif;
     --font-mono: ui-monospace, "Cascadia Code", "Fira Code", monospace;
     --font-display: italicInter, var(--font-sans);
 
@@ -415,6 +416,7 @@
     --transition-transform: transform var(--duration-base) var(--ease-in-out);
     --transition-theme: all var(--duration-slow) var(--ease-in-out);
     --transition-card:
+        all var(--duration-base) var(--ease-in-out),
         transform var(--duration-base) var(--ease-in-out),
         box-shadow var(--duration-base) var(--ease-in-out);
     --transition-modal:
@@ -665,5 +667,11 @@ img {
 ul {
     list-style: none;
     margin: 0;
+    padding: 0;
+}
+
+/* toastify */
+
+.Toastify {
     padding: 0;
 }

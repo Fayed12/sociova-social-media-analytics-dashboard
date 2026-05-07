@@ -1,0 +1,100 @@
+.contactSection {
+    padding: var(--spacing-section-lg) var(--spacing-gutter);
+    background-color: var(--color-background);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-10);
+}
+
+.contactHeader {
+    text-align: center;
+    max-width: 600px;
+}
+
+.contactHeader h2 {
+    color: var(--color-on-surface);
+    margin-bottom: var(--space-4);
+}
+
+.contactHeader p {
+    color: var(--color-on-surface-variant);
+}
+
+.formContainer {
+    width: 100%;
+    max-width: 800px;
+    background-color: var(--color-surface-container);
+    border-radius: var(--radius-xl);
+    padding: var(--space-10);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--color-surface-container-highest);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.inputGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6);
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.inputGroup label {
+    font-size: var(--type-label-size);
+    font-weight: var(--weight-semibold);
+    color: var(--color-on-surface-variant);
+    letter-spacing: var(--tracking-wider);
+    text-transform: uppercase;
+}
+
+.textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: var(--spacing-input-y) var(--spacing-input-x);
+    font-size: var(--type-body-md-size);
+    font-family: var(--font-sans);
+    color: var(--color-on-surface);
+    background-color: var(--color-surface-container);
+    border: 1px solid var(--color-outline-variant);
+    border-radius: var(--radius-input);
+    transition: var(--transition-colors);
+    outline: none;
+    resize: vertical;
+}
+
+.textarea:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 1px var(--color-primary);
+}
+
+.error {
+    color: var(--color-error);
+    font-size: var(--type-caption-size);
+    margin-top: var(--space-1);
+}
+
+.buttonContainer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: var(--space-4);
+}
+
+@media (max-width: 768px) {
+    .inputGrid {
+        grid-template-columns: 1fr;
+    }
+    
+    .formContainer {
+        padding: var(--space-6);
+    }
+}

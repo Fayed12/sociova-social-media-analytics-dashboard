@@ -5,32 +5,176 @@
             "name": "mohamed fayed",
             "email": "mohamed@gmail.com",
             "password": "1234546"
-        },
-        {
-            "id": 2,
-            "name": "noha hosny",
-            "email": "noha@gmail.com",
-            "password": "1234546"
         }
     ],
-    "posts": [
+    "analytics": {
+        "totalImpressions": 2400000,
+        "engagementRate": 4.8,
+        "engagementGrowth": 18.2,
+        "engagementDrop": 1.2
+    },
+    "engagementOverTime": [
+        {
+            "date": "Oct 1",
+            "engagement": 1800
+        },
+        {
+            "date": "Oct 8",
+            "engagement": 5000
+        },
+        {
+            "date": "Oct 15",
+            "engagement": 7400
+        },
+        {
+            "date": "Oct 22",
+            "engagement": 6800
+        },
+        {
+            "date": "Oct 30",
+            "engagement": 9200
+        }
+    ],
+    "platformEngagement": [
         {
             "id": 1,
-            "title": "Post 1",
-            "content": "Content 1",
-            "author": "John Doe",
-            "likes": 10,
-            "comments": 5,
-            "createdAt": "2022-01-01"
+            "platform": "Instagram",
+            "percentage": 45,
+            "count": 5400
         },
         {
             "id": 2,
-            "title": "Post 2",
-            "content": "Content 2",
-            "author": "Jane Doe",
-            "likes": 20,
-            "comments": 10,
-            "createdAt": "2022-01-02"
+            "platform": "Twitter",
+            "percentage": 30,
+            "count": 3600
+        },
+        {
+            "id": 3,
+            "platform": "LinkedIn",
+            "percentage": 25,
+            "count": 3000
+        }
+    ],
+    "contentPerformance": [
+        {
+            "id": 1,
+            "title": "Q3 Performance Breakdown",
+            "image": "/images/post-1.jpg",
+            "type": "video",
+            "date": "2023-10-12",
+            "likes": 12405,
+            "comments": 842,
+            "shares": 3190,
+            "saves": 1402,
+            "score": "High"
+        },
+        {
+            "id": 2,
+            "title": "Global Network Expansion",
+            "image": "/images/post-2.jpg",
+            "type": "image",
+            "date": "2023-10-10",
+            "likes": 8920,
+            "comments": 415,
+            "shares": 1204,
+            "saves": 890,
+            "score": "Medium"
+        },
+        {
+            "id": 3,
+            "title": "Infrastructure Update V2",
+            "image": "/images/post-3.jpg",
+            "type": "video",
+            "date": "2023-10-05",
+            "likes": 15800,
+            "comments": 1240,
+            "shares": 4500,
+            "saves": 2100,
+            "score": "High"
+        }
+    ],
+    "topRegions": [
+        {
+            "id": 1,
+            "country": "United States",
+            "percentage": 42.5
+        },
+        {
+            "id": 2,
+            "country": "United Kingdom",
+            "percentage": 18.2
+        },
+        {
+            "id": 3,
+            "country": "Canada",
+            "percentage": 12.8
+        },
+        {
+            "id": 4,
+            "country": "Australia",
+            "percentage": 8.4
+        },
+        {
+            "id": 5,
+            "country": "Germany",
+            "percentage": 5.1
+        }
+    ],
+    "activeHours": [
+        {
+            "day": "Mon",
+            "activity": 80
+        },
+        {
+            "day": "Tue",
+            "activity": 95
+        },
+        {
+            "day": "Wed",
+            "activity": 60
+        },
+        {
+            "day": "Thu",
+            "activity": 75
+        },
+        {
+            "day": "Fri",
+            "activity": 100
+        },
+        {
+            "day": "Sat",
+            "activity": 30
+        },
+        {
+            "day": "Sun",
+            "activity": 20
+        }
+    ],
+    "engagementVelocity": [
+        {
+            "time": "00:00",
+            "views": 1800,
+            "interactions": 900
+        },
+        {
+            "time": "06:00",
+            "views": 2200,
+            "interactions": 1500
+        },
+        {
+            "time": "12:00",
+            "views": 6000,
+            "interactions": 4500
+        },
+        {
+            "time": "18:00",
+            "views": 7200,
+            "interactions": 6200
+        },
+        {
+            "time": "24:00",
+            "views": 8400,
+            "interactions": 7800
         }
     ]
 }

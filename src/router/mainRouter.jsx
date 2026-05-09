@@ -17,7 +17,13 @@ import OfflinePage from "../pages/offline-page/offlinePage";
 const LandingPage = lazy(() => import("../pages/landing-page/landingPage"))
 const App = lazy(() => import("../App"))
 const LoginPage = lazy(() => import("../pages/login-Page/loginPage"))
+
 const MainDashboard = lazy(() => import("../layouts/mainDashboard"))
+const OverviewPage = lazy(() => import("../pages/dashboard-layout/overview-page/overviewPage"))
+const InsightsPage = lazy(() => import("../pages/dashboard-layout/insights-page/insightsPage"))
+const ContentPage = lazy(() => import("../pages/dashboard-layout/content-page/contentPage"))
+const AudiencePage = lazy(() => import("../pages/dashboard-layout/audience-page/audiencePage"))
+const AnalyticsPage = lazy(() => import("../pages/dashboard-layout/analytics-page/analyticsPage"))
 
 // router
 const router = createBrowserRouter([
@@ -87,6 +93,56 @@ const router = createBrowserRouter([
                         <ErrorPage />
                     </SuspenseComponent>
                 ),
+                children: [
+                    {
+                        index: true,
+                        element: (
+                            <SuspenseComponent>
+                                <OverviewPage />
+                            </SuspenseComponent>
+                        ),
+                    },
+                    {
+                        path: "overview",
+                        element: (
+                            <SuspenseComponent>
+                                <OverviewPage />
+                            </SuspenseComponent>
+                        ),
+                    },
+                    {
+                        path: "insights",
+                        element: (
+                            <SuspenseComponent>
+                                <InsightsPage />
+                            </SuspenseComponent>
+                        ),
+                    },
+                    {
+                        path: "content",
+                        element: (
+                            <SuspenseComponent>
+                                <ContentPage />
+                            </SuspenseComponent>
+                        ),
+                    },
+                    {
+                        path: "audience",
+                        element: (
+                            <SuspenseComponent>
+                                <AudiencePage />
+                            </SuspenseComponent>
+                        ),
+                    },
+                    {
+                        path: "analytics",
+                        element: (
+                            <SuspenseComponent>
+                                <AnalyticsPage />
+                            </SuspenseComponent>
+                        ),
+                    },
+                ],
             },
             {
                 path: "*",

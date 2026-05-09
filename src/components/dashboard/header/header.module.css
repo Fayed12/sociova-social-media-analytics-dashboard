@@ -1,0 +1,201 @@
+.header {
+    height: var(--layout-topbar-height);
+    position: sticky;
+    top: 0;
+    z-index: var(--z-topbar);
+    background-color: rgba(11, 19, 38, 0.7);
+    backdrop-filter: var(--topbar-blur);
+    -webkit-backdrop-filter: var(--topbar-blur);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--spacing-section);
+    border-bottom: 1px solid var(--color-surface-variant);
+    transition: var(--transition-theme);
+    flex-shrink: 0;
+}
+
+:global(.light) .header {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 1024px) {
+    .header {
+        padding: 0 var(--spacing-margin);
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 0 var(--spacing-gutter);
+    }
+}
+
+.headerLeft {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.menuButton {
+    background: none;
+    border: none;
+    color: var(--color-on-surface);
+    font-size: var(--icon-xl);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-1);
+    border-radius: var(--radius-sm);
+    transition: var(--transition-colors);
+}
+
+.menuButton:hover {
+    background-color: var(--color-surface-variant);
+}
+
+.breadcrumb {
+    color: var(--color-text-secondary);
+    font-size: var(--type-body-sm-size);
+    font-weight: var(--weight-medium);
+}
+
+.headerRight {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.searchContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .searchContainer {
+        display: none;
+    }
+}
+
+.searchIcon {
+    position: absolute;
+    left: var(--space-3);
+    color: var(--color-text-muted);
+    font-size: var(--icon-md);
+    pointer-events: none;
+}
+
+.searchInput {
+    height: var(--input-height);
+    width: 240px;
+    background-color: var(--color-surface-container);
+    border: 1px solid var(--color-surface-variant);
+    border-radius: var(--radius-md);
+    padding: 0 var(--space-3) 0 var(--space-10);
+    color: var(--color-text-primary);
+    font-family: inherit;
+    font-size: var(--type-body-sm-size);
+    transition: var(--transition-colors);
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    background-color: var(--color-surface);
+}
+
+.themeToggle {
+    background: none;
+    border: none;
+    color: var(--color-text-secondary);
+    font-size: var(--icon-lg);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-2);
+    border-radius: var(--radius-full);
+    transition: var(--transition-colors);
+}
+
+.themeToggle:hover {
+    background-color: var(--color-surface-variant);
+    color: var(--color-on-surface);
+}
+
+.avatar {
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: var(--transition-colors);
+}
+
+.avatar:hover {
+    border-color: var(--color-primary);
+}
+
+.profileContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.profileModal {
+    position: absolute;
+    top: calc(100% + var(--space-2));
+    right: 0;
+    width: 260px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-surface-variant);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    padding: var(--spacing-card-padding-sm);
+    z-index: var(--z-dropdown);
+    animation: fadeIn var(--duration-fast) var(--ease-out);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profileHeader {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--color-surface-variant);
+}
+
+.profileInfo {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.profileName {
+    font-size: var(--type-body-md-size);
+    font-weight: var(--weight-bold);
+    color: var(--color-text-primary);
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.profileEmail {
+    font-size: var(--type-body-sm-size);
+    color: var(--color-text-secondary);
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+

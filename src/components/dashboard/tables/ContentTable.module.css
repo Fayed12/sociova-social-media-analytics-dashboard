@@ -1,0 +1,105 @@
+.tableWrapper {
+    width: 100%;
+}
+
+.tableContainer {
+    background-color: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+.tableHeadCell {
+    background-color: transparent !important;
+    color: var(--color-text-secondary) !important;
+    border-bottom: 1px solid var(--color-surface-variant) !important;
+    font-size: var(--type-caption-size) !important;
+    font-weight: var(--weight-bold) !important;
+    letter-spacing: var(--tracking-wider) !important;
+    text-transform: uppercase;
+}
+
+.tableRow {
+    transition: background-color var(--duration-short) ease;
+}
+
+.tableRow:hover {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+}
+
+.tableCell {
+    border-bottom: 1px solid var(--color-surface-variant) !important;
+    color: var(--color-on-surface) !important;
+    font-size: var(--type-body-sm-size) !important;
+}
+
+.assetFlex {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.assetTitle {
+    font-weight: var(--weight-semibold);
+    color: var(--color-on-surface);
+    margin: 0 0 2px 0;
+}
+
+.assetDate {
+    font-size: var(--type-caption-size);
+    color: var(--color-text-secondary);
+    margin: 0;
+}
+
+.typeIconWrapper {
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-variant);
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    transition: all var(--duration-short) ease;
+}
+
+.typeIconWrapper:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.typeIconIcon {
+    font-size: var(--icon-lg);
+}
+
+.typeVideo {
+    color: var(--color-primary);
+}
+
+.typeImage {
+    color: var(--color-secondary);
+}
+
+.scoreBadge {
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    font-size: var(--type-caption-size);
+    font-weight: var(--weight-semibold);
+    display: inline-block;
+}
+
+.high {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: var(--color-trend-up);
+}
+
+.med, .medium {
+    background-color: rgba(245, 158, 11, 0.15);
+    color: var(--color-trend-down);
+}
+
+.low {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #ef4444;
+}
+
+.pagination {
+    margin-top: var(--space-2);
+}

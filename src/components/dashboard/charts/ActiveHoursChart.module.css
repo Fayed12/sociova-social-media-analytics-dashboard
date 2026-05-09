@@ -1,0 +1,16 @@
+.chartWrapper {
+    width: 100%;
+    margin-top: var(--space-4);
+    display: flex;
+    flex-direction: column;
+}
+
+.xAxisLabels {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 40px;
+    padding-right: 30px;
+    margin-top: var(--space-2);
+    font-size: var(--type-caption-size);
+    color: var(--color-text-secondary);
+}

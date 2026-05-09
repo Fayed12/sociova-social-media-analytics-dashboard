@@ -39,7 +39,12 @@ function LoginPage() {
         if (user) {
             setTimeout(() => {
                 toast.update(loadingToast, { render: "Login successful!", type: "success", isLoading: false, autoClose: 1200 });
-                setUserDetails(user)
+
+                // remove password from user
+                delete user.password;
+                setUserDetails(user);
+
+                // check remember me
                 if (data.remember) {
                     localStorage.setItem("userDetails", JSON.stringify(user));
                 } else {
